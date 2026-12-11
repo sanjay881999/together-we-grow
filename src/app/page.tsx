@@ -30,8 +30,8 @@ export default function Home() {
   className="object-contain"
 />
   <span>
-    <strong>Together We Grow</strong>
-    <small>Kanmaniyapuram | ஒன்றிணைந்து வளர்வோம்</small>
+    <strong>Together We Grow | Kanmaniyapuram</strong>
+    <small>ஒன்றிணைந்து வளர்வோம்</small>
   </span>
 </a>
 
@@ -42,7 +42,7 @@ export default function Home() {
           <a href="#support">Support Us</a>
         </div>
 
-        <a href="#request" className="nav-button">
+        <a href="/request-help" className="nav-button">
           Request Help
         </a>
       </nav>
@@ -62,7 +62,7 @@ export default function Home() {
           </p>
 
           <div className="hero-actions">
-            <a href="#request" className="primary-button">
+            <a href="/request-help" className="primary-button">
               Request Help →
             </a>
             <a href="#support" className="secondary-button">
@@ -101,7 +101,7 @@ export default function Home() {
           every contribution matters.
         </p>
         <div className="hero-actions">
-          <a href="#request" className="primary-button">
+          <a href="/request-help" className="primary-button">
             I Need Help
           </a>
           <a href="#volunteer" className="secondary-button">
@@ -111,7 +111,7 @@ export default function Home() {
       </section>
 
       <footer>
-        <strong>Together We Grow 🌱</strong>
+        <strong>Together We Grow</strong>
         <p>ஒன்றிணைந்து வளர்வோம்</p>
         <small>Built with ❤️ for our community.</small>
         <small>© 2026 Together We Grow.</small>
