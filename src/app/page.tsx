@@ -1,4 +1,4 @@
-
+import Image from "next/image";
 const services = [
   {
     icon: "📚",
@@ -21,12 +21,19 @@ export default function Home() {
     <main>
       <nav className="navbar">
         <a href="#" className="brand">
-          <span className="brand-icon">🌱</span>
-          <span>
-            <strong>Together We Grow - Kanmaniyapuram</strong>
-            <small>ஒன்றிணைந்து வளர்வோம்</small>
-          </span>
-        </a>
+  <Image
+    src="/images/kanmaniyapuram-logo.png"
+    alt="Kanmaniyapuram Logo"
+    width={65}
+    height={65}
+    priority
+    className="brand-logo"
+  />
+  <span>
+    <strong>Together We Grow</strong>
+    <small>Kanmaniyapuram | ஒன்றிணைந்து வளர்வோம்</small>
+  </span>
+</a>
 
         <div className="nav-links">
           <a href="#about">About</a>
