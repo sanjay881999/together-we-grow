@@ -22,13 +22,13 @@ export default function Home() {
       <nav className="navbar">
         <a href="#" className="brand">
   <Image
-    src="/images/kanmaniyapuram-logo.png"
-    alt="Kanmaniyapuram Logo"
-    width={65}
-    height={65}
-    priority
-    className="brand-logo"
-  />
+  src="/logo.png"
+  alt="Kanmaniyapuram Logo"
+  width={80}
+  height={80}
+  priority
+  className="object-contain"
+/>
   <span>
     <strong>Together We Grow</strong>
     <small>Kanmaniyapuram | ஒன்றிணைந்து வளர்வோம்</small>
