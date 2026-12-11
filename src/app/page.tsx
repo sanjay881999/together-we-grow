@@ -42,9 +42,7 @@ export default function Home() {
           <a href="#support">Support Us</a>
         </div>
 
-        <a href="/request-help" className="nav-button">
-          Request Help
-        </a>
+      
       </nav>
 
       <section className="hero">
