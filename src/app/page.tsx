@@ -107,8 +107,8 @@ export default function Home() {
         <strong>Together We Grow 🌱</strong>
         <p>ஒன்றிணைந்து வளர்வோம்</p>
         <small>Built with ❤️ for our community.</small>
-        <small>© {new Date().getFullYear()} Together We Grow.</small>
-      </footer>
+        <small>© 2026 Together We Grow.</small>
+    </footer>
     </main>
   );
 }
