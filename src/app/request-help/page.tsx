@@ -18,36 +18,57 @@ export default function RequestHelp() {
           உங்கள் தேவையை எங்களிடம் தெரிவிக்கவும்.
         </p>
 
-        <form className="space-y-5">
+        <form
+  action="https://formsubmit.co/af3f376c3cbbcd38ac1117f594bdbbd5"
+  method="POST"
+  className="space-y-5"
+>
           <div>
             <label className="block font-medium mb-2">Full Name</label>
-            <input required type="text" placeholder="Enter your name"
-              className="w-full border rounded-lg p-3" />
+            <input
+  name="Full Name"
+  required
+  type="text"
+  placeholder="Enter your name"
+  className="w-full border rounded-lg p-3"
+/>
           </div>
 
           <div>
             <label className="block font-medium mb-2">Contact Number</label>
-            <input required type="tel" placeholder="Enter mobile number"
-              className="w-full border rounded-lg p-3" />
+            <input
+  name="Contact Number"
+  required
+  type="tel"
+  placeholder="Enter mobile number"
+  className="w-full border rounded-lg p-3"
+/>
           </div>
 
           <div>
             <label className="block font-medium mb-2">Type of Help</label>
-            <select value={category}
-              onChange={(e) => setCategory(e.target.value)}
-              className="w-full border rounded-lg p-3">
-              <option>Education</option>
-              <option>Sports</option>
-            </select>
+            <select
+  name="Type of Help"
+  value={category}
+  onChange={(e) => setCategory(e.target.value)}
+  className="w-full border rounded-lg p-3"
+>
+  <option>Education</option>
+  <option>Sports</option>
+</select>
           </div>
 
           <div>
             <label className="block font-medium mb-2">
               What help do you need?
             </label>
-            <textarea required rows={5}
-              placeholder="Explain your requirement..."
-              className="w-full border rounded-lg p-3" />
+            <textarea
+  name="Description"
+  required
+  rows={5}
+  placeholder="Explain your requirement..."
+  className="w-full border rounded-lg p-3"
+/>
           </div>
 
         
